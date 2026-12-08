@@ -1,7 +1,7 @@
 {
-  "name": "helioslauncher",
-  "version": "2.2.1",
-  "productName": "Helios Launcher",
+  "name": "pokequest-launcher",
+  "version": "1.0.2",
+  "productName": "Pokequest Launcher",
   "description": "Modded Minecraft Launcher",
   "author": "Daniel Scalzi (https://github.com/dscalzi/)",
   "license": "UNLICENSED",
@@ -48,5 +48,31 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dscalzi/HeliosLauncher.git"
+  },
+"build": {
+  "productName": "Pokequest",
+  "appId": "com.pokequest.launcher",
+  "forceCodeSigning": false,
+  "win": {
+    "target": "nsis",
+    "icon": "app/assets/images/SealCircle.ico",
+    "artifactName": "Pokequest-Setup.${ext}"
+ },
+"nsis": {
+  "oneClick": false,
+  "allowToChangeInstallationDirectory": true,
+  "createDesktopShortcut": true,
+  "createStartMenuShortcut": true,
+  "shortcutName": "Pokequest"
+},
+"publish": [
+  {
+    "provider": "github",
+    "owner": "Lucho07359",
+    "repo": "Pokequest",
+    "releaseType": "release"
   }
+]
 }
+}
+
